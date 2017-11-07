@@ -1,1 +1,4 @@
-[//]: # (embedd cover image disini)
+## ABSTRAK
+Sistem Informasi Manajemen Aset adalah sistem informasi berbasis internet yang tujuannya menatausahakan barang inventaris milik negara di lingkungan pemerintahan (Kabupaten/Kota/Provinsi). Dengan adanya sistem informasi manajemen ini mempunyai kelebihan dalam membantu user untuk memperoleh data lebih cepat, tepat dan akurat mengenai data aset tetap, penyusutan data mutasi, dan data ruang, dan persediaan barang yang ada.
+
+Untuk mengatasi masalah tersebut penulis mengantisipasi dengan menggunakan beberapa metode diantaranya, metode pengumpulan data seperti wawancara, dan studi pustaka, dan metode analisis. Sistem Informasi yang di gunakan dengan bahasa pemprograman *Ubuntu 17.04* serta menggunakan *Libre Office Writter 5* dengan komputer server berbasis LINUX.
