@@ -1,1 +1,2 @@
-[//]: # (embedd cover image disini)
+## 4. PENUTUP
+Dengan adanya pengembangan dari sistem informasi manajemen aset dan persediaan barang ini untuk meningkatkan kinerja sistem yang telah ada dan berjalan sebelumnya menjadi lebih rapih dan tertata sehingga hasil yang dicapai pada sistem informasi manajemen aset dan persediaan barang ini mempunyai kelebihan untuk memperoleh data yang cepat, tepat dan akurat mengenai aset dan persediaan barang di Pemprov Banten. Sistem memberikan kemudahan dalam beberapa hal seperti : pencatatan data, pendataulangan, perhitungan jumlah dan nilai barang aset.
