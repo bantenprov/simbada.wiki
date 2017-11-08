@@ -152,9 +152,12 @@ Sistem akan dijalankan *(running)* jika sudah tidak ada permasalahan yang akan d
 Berikut ini adalah hasil eksekusi sistem informasi manajemen aset dan persedian barang.
 #### 3.5.1 Layout Tampilan Login
 [![Layout Tampilan Login](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-login.png)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-login.png)
+
 #### 3.5.2 Layout Tampilan Dashboard
 [![Layout Tampilan Dashboard](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard)
+
 #### 3.5.3 Layout Tampilan List Aset
 [![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan)
+
 #### 3.5.4 Layout Tampilan Input Aset
 [![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset)
