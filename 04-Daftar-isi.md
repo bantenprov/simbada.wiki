@@ -30,4 +30,4 @@
 
 3.5 Hasil
 
-**4. PENUTUP**
+**4. [PENUTUP](https://github.com/bantenprov/simbada/wiki/08-Penutup)**
