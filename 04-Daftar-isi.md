@@ -18,7 +18,7 @@
 
 2.3 Metode Analisis
 
-**3. HASIL DAN PEMBAHASAN**
+**3. [HASIL DAN PEMBAHASAN](https://github.com/bantenprov/simbada/wiki/07-Hasil-dan-Pembahasan)**
 
 3.1 Modul
 
