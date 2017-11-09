@@ -154,10 +154,10 @@ Berikut ini adalah hasil eksekusi sistem informasi manajemen aset dan persedian 
 [![Layout Tampilan Login](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-login.png)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-login.png)
 
 #### 3.5.2 Layout Tampilan Dashboard
-[![Layout Tampilan Dashboard](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard)
+[![Layout Tampilan Dashboard](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard.png)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-dashboard.png)
 
 #### 3.5.3 Layout Tampilan List Aset
-[![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan)
+[![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan.png)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-list-laporan.png)
 
 #### 3.5.4 Layout Tampilan Input Aset
-[![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset)
+[![Layout Tampilan List Aset](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset.png)](http://img.bangunbanten.com/aset-dan-penyediaan-barang/design-tampilan/20171023_layout-input-aset.png)
