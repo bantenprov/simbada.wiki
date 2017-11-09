@@ -10,7 +10,7 @@
 
 1.4 Karakteristik Produk
 
-**2. METODE PENELITIAN**
+**2. [METODE PENELITIAN](https://github.com/bantenprov/simbada/wiki/06-Metode-Penelitian)**
 
 2.1 Metode yang Digunakan
 
