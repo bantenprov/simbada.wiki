@@ -1,6 +1,6 @@
 **Daftar Isi**
 
-**1. PENDAHULUAN**
+**1. [PENDAHULUAN](https://github.com/bantenprov/simbada/wiki/05-Pendahuluan)**
 
 1.1 Latar Belakang
 
