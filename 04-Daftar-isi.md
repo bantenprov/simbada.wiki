@@ -1,7 +1,7 @@
 ## DAFTAR ISI
 **Halaman Judul**
 
-**Abstak**
+**[Abstak](https://github.com/bantenprov/simbada/wiki/03-Abstrak)**
 
 **Daftar Isi**
 
